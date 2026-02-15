@@ -1,0 +1,25 @@
+ .image-row {
+	 width: auto;
+	 height: 440px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 10px;
+	 overflow-y: auto; 
+     padding: 10px;
+     box-sizing: border-box;
+        }
+.image-row{
+	overflow-x: scroll;
+	scroll-snap-type: x mandatory;}
+.image-row > img{
+	width: 440px;
+    height: 440px;
+    object-fit: cover;
+    border: 2px solid #333;
+    border-radius: 10px;
+    transition: transform 0.3s;
+    max-width: 100%;
+	scroll-snap-align: center;
+}
+

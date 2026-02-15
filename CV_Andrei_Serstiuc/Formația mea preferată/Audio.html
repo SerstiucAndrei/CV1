@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Måneskin - Audio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="Pagina principala.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .album-art {
+            width: 200px;
+            height: 200px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            object-fit: cover;
+        }
+        
+        .album-art:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            padding: 30px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .track-card {
+            width: 100%;
+            max-width: 400px;
+            background: linear-gradient(145deg, #525252, #3d3d3d);
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .track-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Enhanced audio player styling */
+        .audio-container {
+            margin-top: 25px;
+            width: 100%;
+        }
+        
+        audio {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        audio:hover {
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .track-card h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin: 15px 0;
+        }
+        
+        footer {
+            text-align: center;
+            color: aliceblue;
+            padding: 30px 0;
+            margin-top: 40px;
+            background-color: rgba(0,0,0,0.2);
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+                padding: 20px;
+            }
+            
+            .track-card {
+                max-width: 100%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body style="background-color: #646464">
+    <div class="navbar">
+        <ul class="navbar">
+            <li>
+                <a class="navbar" href="index.html">
+                    <p style="color: aliceblue">Despre Formatie</p>
+                </a>
+            </li>
+            <li>
+                <a class="navbar" href="Membrii.html">
+                    <p style="color: aliceblue">Membrii</p>
+                </a>
+            </li>
+            <li>
+                <a class="navbar" href="https://maneskin.com/">
+                    <p style="color: aliceblue">Official Website</p>
+                </a>
+            </li>
+            <li>
+                <a class="navbar" href= "discografie.html">
+                    <p style="color: aliceblue">Discografie</p>
+                </a>
+            </li>
+            <li>
+                <a class="navbar" href= "Audio.html">
+                    <p style="color: aliceblue">Audio</p>
+                </a>
+            </li>
+            <li>
+                <a class="navbar" href="video.html">
+                    <p style="color: aliceblue">Video</p>
+                </a>
+            </li>
+        </ul>
+    </div>
+    
+    <main style="display: flex; align-items: center; flex-direction: column; padding: 40px 20px;">
+        <h1>Måneskin Audio</h1>
+        <p style="color: #d1d1d1; font-family: 'Montserrat', sans-serif; max-width: 600px; text-align: center; margin-top: 0;">
+            Ascultă câteva dintre cele mai populare piese ale lui Måneskin. Apasă butonul de redare pentru a experimenta sunetul lor unic.
+        </p>
+    </main>
+    
+    <div class="container">
+        <div class="track-card">
+            <img src="foto/Chapman.jpg" alt="Mark Chapman Album Art" class="album-art">
+            <h1>Mark Chapman</h1>
+            <div class="audio-container">
+                <audio controls>
+                    <source src="audio/rush/maneskin-mark-chapman-mp3.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+
+        <div class="track-card">
+            <img src="foto/bla bla bla.jpg" alt="Bla Bla Bla Album Art" class="album-art">
+            <h1>Bla Bla Bla</h1>
+            <div class="audio-container">
+                <audio controls>
+                    <source src="audio/rush/maneskin-bla-bla-bla-mp3.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Måneskin Fan Page | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
